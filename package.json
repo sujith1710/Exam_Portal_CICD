@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/klu2300033050/Exam_portal_CICD.git", 
+  "homepage": "https://github.com/sujith1710/Exam_Portal_CICD.git", 
   "scripts": {
     "dev": "vite",
     "build": "vite build",
